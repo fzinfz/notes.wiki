@@ -25,9 +25,8 @@ Relay:  lsbridge -s server_addr -f
 
 # Optimize
 
+## OS
 https://github.com/iMeiji/shadowsocks_install/wiki/shadowsocks-optimize
-
-
 
 ## 速锐
 
@@ -53,6 +52,4 @@ chmod +x /etc/rc.local
 echo sh /fs/start.sh >> /etc/rc.local
 
 crontab -e  	
-0 3 * * * sh /fs/restart.sh`
-
-
+0 3 * * * sh /fs/restart.sh
