@@ -1,10 +1,15 @@
+# Optimize
 
+https://github.com/iMeiji/shadowsocks_install/wiki/shadowsocks-optimize
 
-Auto install Shadowsocks Server:
+# Auto install Shadowsocks Server:
 
 https://github.com/teddysun/shadowsocks_install
 
-shadowsocks-libev install at Debian or CentOS:
+https://github.com/iMeiji/shadowsocks_install
+
+
+## shadowsocks-libev install at Debian or CentOS:
 
 https://teddysun.com/357.html
 
