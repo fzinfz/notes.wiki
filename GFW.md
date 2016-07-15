@@ -6,26 +6,24 @@
 
 # Shadowsocks
 
-## Auto install Shadowsocks Server:
-
+Auto install:  
 https://github.com/teddysun/shadowsocks_install  
 https://github.com/iMeiji/shadowsocks_install
 
-### shadowsocks on CentOS
+
 ```
+#Python version on CentOS
 yum install python-setuptools && easy_install pip
 pip install shadowsocks
 
 sudo ssserver -p 443 -k password -m rc4-md5 --user nobody -d start
-```
 
-### shadowsocks-libev install at Debian or CentOS:
-
-https://teddysun.com/357.html  
-```
+#C version: https://teddysun.com/357.html  
 wget --no-check-certificate https://raw.githubusercontent.com/teddysun/shadowsocks_install/master/shadowsocks-libev.sh  
 chmod +x shadowsocks-libev.sh  
 ./shadowsocks-libev.sh 2>&1 | tee shadowsocks-libev.log
+
+/etc/init.d/shadowsocks status
 ```
 https://gist.github.com/aa65535/ea090063496b0d3a1748
 
