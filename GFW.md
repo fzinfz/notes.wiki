@@ -5,6 +5,7 @@
 
 
 # Shadowsocks
+https://github.com/shadowsocks/shadowsocks/tree/master
 
 Auto install:  
 https://github.com/teddysun/shadowsocks_install  
