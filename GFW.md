@@ -18,7 +18,7 @@ pip install shadowsocks
 
 sudo ssserver -p 443 -k password -m rc4-md5 --user nobody -d start
 
-#C version: https://teddysun.com/357.html  
+#C version on CentOS: https://teddysun.com/357.html  
 wget --no-check-certificate https://raw.githubusercontent.com/teddysun/shadowsocks_install/master/shadowsocks-libev.sh  
 chmod +x shadowsocks-libev.sh  
 ./shadowsocks-libev.sh 2>&1 | tee shadowsocks-libev.log
