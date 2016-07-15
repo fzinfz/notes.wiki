@@ -8,11 +8,11 @@ https://github.com/iMeiji/shadowsocks_install
 ### shadowsocks-libev install at Debian or CentOS:
 
 https://teddysun.com/357.html  
-
+```
 wget --no-check-certificate https://raw.githubusercontent.com/teddysun/shadowsocks_install/master/shadowsocks-libev.sh  
 chmod +x shadowsocks-libev.sh  
 ./shadowsocks-libev.sh 2>&1 | tee shadowsocks-libev.log
-
+```
 https://gist.github.com/aa65535/ea090063496b0d3a1748
 
 ### Docker
@@ -23,23 +23,21 @@ docker run -d -p 1984:1984 oddrationale/docker-shadowsocks -s 0.0.0.0 -p 1984 -k
 https://github.com/dockerzone/shadowsocks-server  
 docker pull dockerzone/shadowsocks-server:latest
 
+---
 # LightSword
 https://github.com/UnsignedInt8/LightSword  
 https://medium.com/@UnsignedInt8  
-
+```
 curl --silent --location https://rpm.nodesource.com/setup_4.x | bash -  
 yum install -y nodejs
 
 npm install lightsword -g
 
-**Server**  
 lsserver --password abc123 --port 1234 --method aes-256-cfb --fork --cluster  
-**Client**  
 lslocal -s server_addr -f   
-**Relay**  
 lsbridge -s server_addr -f  
-
-
+```
+---
 # Optimize
 
 ## OS
@@ -47,15 +45,15 @@ https://github.com/iMeiji/shadowsocks_install/wiki/shadowsocks-optimize
 
 ### ServerSpeeder
 https://www.91yun.org/serverspeeder91yun  
-
+```
 wget -N --no-check-certificate https://raw.githubusercontent.com/91yun/serverspeeder/master/serverspeeder-all.sh && bash serverspeeder-all.sh  
 
 /serverspeeder/bin/serverSpeeder.sh help
-
+```
 ## Finalspeed
 
 https://blog.kuoruan.com/82.html
-
+```
 service iptables start  
 iptables -I INPUT -p tcp --dport ssh端口号 -j ACCEPT  
 iptables -I OUTPUT -p tcp --sport ssh端口号 -j ACCEPT  
@@ -72,3 +70,4 @@ echo sh /fs/start.sh >> /etc/rc.local
 
 crontab -e  	
 0 3 * * * sh /fs/restart.sh
+```
