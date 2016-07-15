@@ -2,6 +2,10 @@
 
 https://github.com/iMeiji/shadowsocks_install/wiki/shadowsocks-optimize
 
+`查看锐速当前状态/serverspeeder/bin/serverSpeeder.sh stats
+
+查看所有命令/serverspeeder/bin/serverSpeeder.sh help`
+
 # Auto install Shadowsocks Server:
 
 https://github.com/teddysun/shadowsocks_install
