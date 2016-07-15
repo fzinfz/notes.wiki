@@ -55,12 +55,13 @@ lsbridge -s server_addr -f
 https://github.com/iMeiji/shadowsocks_install/wiki/shadowsocks-optimize
 
 ### ServerSpeeder
-https://www.91yun.org/serverspeeder91yun  
 ```
 wget -N --no-check-certificate https://raw.githubusercontent.com/91yun/serverspeeder/master/serverspeeder-all.sh && bash serverspeeder-all.sh  
 
 /serverspeeder/bin/serverSpeeder.sh help
 ```
+Supported kernels:  https://www.91yun.org/serverspeeder91yun  
+
 ## Finalspeed
 
 https://blog.kuoruan.com/82.html
