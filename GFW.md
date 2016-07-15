@@ -71,7 +71,11 @@ https://github.com/iMeiji/shadowsocks_install/wiki/shadowsocks-optimize
 
 ### ServerSpeeder
 ```
+#Install
 wget -N --no-check-certificate https://raw.githubusercontent.com/91yun/serverspeeder/master/serverspeeder-all.sh && bash serverspeeder-all.sh  
+
+#Uninstall
+chattr -i /serverspeeder/etc/apx* && /serverspeeder/bin/serverSpeeder.sh uninstall -f
 
 /serverspeeder/bin/serverSpeeder.sh help
 ```
