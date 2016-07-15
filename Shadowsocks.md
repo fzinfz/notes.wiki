@@ -2,6 +2,10 @@
 
 https://github.com/iMeiji/shadowsocks_install/wiki/shadowsocks-optimize
 
+## 速锐
+一键安装速锐破解版: 
+`wget -N --no-check-certificate https://raw.githubusercontent.com/91yun/serverspeeder/master/serverspeeder-all.sh && bash serverspeeder-all.sh`
+
 查看锐速当前状态/serverspeeder/bin/serverSpeeder.sh stats
 
 查看所有命令/serverspeeder/bin/serverSpeeder.sh help
