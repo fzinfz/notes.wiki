@@ -39,6 +39,9 @@ https://github.com/dockerzone/shadowsocks-server
 ```
 docker pull dockerzone/shadowsocks-server:latest
 ```
+###Multi Users
+https://github.com/mengskysama/shadowsocks/tree/manyuser  
+https://github.com/orvice/ss-panel
 
 ---
 # LightSword
