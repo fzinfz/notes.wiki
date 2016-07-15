@@ -38,6 +38,7 @@ docker pull dockerzone/shadowsocks-server:latest
 https://github.com/UnsignedInt8/LightSword  
 https://medium.com/@UnsignedInt8  
 ```
+#CentOS: https://nodejs.org/en/download/package-manager/#enterprise-linux-and-fedora
 curl --silent --location https://rpm.nodesource.com/setup_4.x | bash -  
 yum install -y nodejs
 
