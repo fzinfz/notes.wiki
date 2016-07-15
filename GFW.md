@@ -18,10 +18,10 @@ https://gist.github.com/aa65535/ea090063496b0d3a1748
 ### Docker
 
 https://github.com/oddrationale/docker-shadowsocks   
-docker run -d -p 1984:1984 oddrationale/docker-shadowsocks -s 0.0.0.0 -p 1984 -k $SSPASSWORD -m aes-256-cfb
+`docker run -d -p 1984:1984 oddrationale/docker-shadowsocks -s 0.0.0.0 -p 1984 -k $SSPASSWORD -m aes-256-cfb`
 
 https://github.com/dockerzone/shadowsocks-server  
-docker pull dockerzone/shadowsocks-server:latest
+`docker pull dockerzone/shadowsocks-server:latest`
 
 ---
 # LightSword
