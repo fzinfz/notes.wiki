@@ -8,17 +8,31 @@ https://github.com/iMeiji/shadowsocks_install
 ### shadowsocks-libev install at Debian or CentOS:
 
 https://teddysun.com/357.html  
+
+wget --no-check-certificate https://raw.githubusercontent.com/teddysun/shadowsocks_install/master/shadowsocks-libev.sh  
+chmod +x shadowsocks-libev.sh  
+./shadowsocks-libev.sh 2>&1 | tee shadowsocks-libev.log
+
 https://gist.github.com/aa65535/ea090063496b0d3a1748
 
+### Docker
+
+https://github.com/oddrationale/docker-shadowsocks   
+docker run -d -p 1984:1984 oddrationale/docker-shadowsocks -s 0.0.0.0 -p 1984 -k $SSPASSWORD -m aes-256-cfb
+
+https://github.com/dockerzone/shadowsocks-server  
+docker pull dockerzone/shadowsocks-server:latest
+
 # LightSword
-https://github.com/UnsignedInt8/LightSword
+https://github.com/UnsignedInt8/LightSword  
+https://medium.com/@UnsignedInt8  
 
 curl --silent --location https://rpm.nodesource.com/setup_4.x | bash -  
 yum install -y nodejs
 
 npm install lightsword -g
 
-Server: lsserver -f  
+Server: lsserver --password abc123 --port 1234 --method aes-256-cfb --fork --cluster
 Client: lslocal -s server_addr -f  
 Relay:  lsbridge -s server_addr -f  
 
