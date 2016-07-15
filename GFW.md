@@ -11,6 +11,14 @@
 https://github.com/teddysun/shadowsocks_install  
 https://github.com/iMeiji/shadowsocks_install
 
+### shadowsocks on CentOS
+```
+yum install python-setuptools && easy_install pip
+pip install shadowsocks
+
+sudo ssserver -p 443 -k password -m rc4-md5 --user nobody -d start
+```
+
 ### shadowsocks-libev install at Debian or CentOS:
 
 https://teddysun.com/357.html  
@@ -44,9 +52,17 @@ yum install -y nodejs
 
 npm install lightsword -g
 
-lsserver --password abc123 --port 1234 --method aes-256-cfb --fork --cluster  
+lsserver --password abc123 --port 8081 --method aes-256-cfb --fork --cluster  
 lslocal -s server_addr -f   
 lsbridge -s server_addr -f  
+```
+---
+# Firewall
+```
+firewall-cmd --zone=public --add-port=4433/tcp --permanent
+firewall-cmd --zone=public --add-port=4433/udp--permanent
+firewall-cmd --reload
+firewall-cmd --list-all
 ```
 ---
 # Optimize
