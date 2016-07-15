@@ -1,6 +1,6 @@
 # My Table of content
-- [Shadowsocks](#Shadowsocks)
-- [Lightsword](# Lightsword)
+- [Shadowsocks](#shadowsocks)
+- [Lightsword](#lightsword)
 
 
 # Shadowsocks
