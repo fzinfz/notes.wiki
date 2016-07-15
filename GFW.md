@@ -1,7 +1,7 @@
 # My Table of content
 - [Shadowsocks](#shadowsocks)
 - [Lightsword](#lightsword)
-- [Optimize](#Optimize)
+- [Optimize](#optimize)
 
 
 # Shadowsocks
