@@ -32,9 +32,9 @@ yum install -y nodejs
 
 npm install lightsword -g
 
-Server: lsserver --password abc123 --port 1234 --method aes-256-cfb --fork --cluster
-Client: lslocal -s server_addr -f  
-Relay:  lsbridge -s server_addr -f  
+**Server** lsserver --password abc123 --port 1234 --method aes-256-cfb --fork --cluster  
+**Client** lslocal -s server_addr -f   
+**Relay**  lsbridge -s server_addr -f  
 
 
 # Optimize
