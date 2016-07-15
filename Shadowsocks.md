@@ -13,8 +13,8 @@ https://github.com/iMeiji/shadowsocks_install/wiki/shadowsocks-optimize
 https://blog.kuoruan.com/82.html
 
 `service iptables start
-iptables -I INPUT -p tcp --dport ssh端口号 -j ACCEPT
-iptables -I OUTPUT -p tcp --sport ssh端口号 -j ACCEPT
+iptables -I INPUT -p tcp --dport ssh端口号 -j ACCEPT  
+iptables -I OUTPUT -p tcp --sport ssh端口号 -j ACCEPT  
 service iptables save
 
 wget  https://soft.kuoruan.com/finalspeed/install_fs.sh
