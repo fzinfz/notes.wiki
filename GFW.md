@@ -105,5 +105,3 @@ echo sh /fs/start.sh >> /etc/rc.local
 crontab -e  	
 0 3 * * * sh /fs/restart.sh
 ```
-
-[AD] VPS Recommandation: [Vultr](http://www.vultr.com/?ref=6916363-3B)(Will get additional $20, expires in 1 year )
