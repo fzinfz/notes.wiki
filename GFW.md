@@ -85,7 +85,7 @@ chattr -i /serverspeeder/etc/apx* && /serverspeeder/bin/serverSpeeder.sh uninsta
 Supported kernels:  https://www.91yun.org/serverspeeder91yun  
 ```
 #CentOS 7.1
-rpm -ivh http://vault.centos.org/7.1.1503/updates/x86_64/Package                 s/kernel-3.10.0-229.1.2.el7.x86_64.rpm --force
+rpm -ivh http://vault.centos.org/7.1.1503/updates/x86_64/Packages/kernel-3.10.0-229.1.2.el7.x86_64.rpm --force
 ```
 
 ## Finalspeed
