@@ -1,15 +1,18 @@
 <!-- TOC -->
 
 - [Firewall](#firewall)
+- [Cow - Auto detect blocked sites](#cow-auto-detect-blocked-sites)
+- [GO Simple Tunnel](#go-simple-tunnel)
 - [Shadowsocks](#shadowsocks)
 	- [Auto install](#auto-install)
 	- [Python version on CentOS](#python-version-on-centos)
 	- [C version on CentOS](#c-version-on-centos)
 	- [Docker](#docker)
 	- [Multi Users](#multi-users)
-	- [Manager](#manager)
+	- [Manager/Pnael](#managerpnael)
 - [LightSword](#lightsword)
 	- [CentOS](#centos)
+- [Other tools](#other-tools)
 - [Reversed Proxy](#reversed-proxy)
 	- [Google](#google)
 - [Optimize](#optimize)
@@ -18,7 +21,9 @@
 		- [ServerSpeeder](#serverspeeder)
 			- [Supported kernels](#supported-kernels)
 	- [Server + Client both sides](#server-client-both-sides)
+		- [KCPTun](#kcptun)
 		- [Finalspeed](#finalspeed)
+- [introspectable tunnels to localhost](#introspectable-tunnels-to-localhost)
 
 <!-- /TOC -->
 
