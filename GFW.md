@@ -151,7 +151,7 @@ https://github.com/xtaci/kcptun
 ./server_linux_amd64 -t "127.0.0.1:8388" -l ":554" -mode fast2  // 转发到服务器的本地8388端口
 ./client_darwin_amd64 -r "服务器IP地址:554" -l ":8388" -mode fast2 
 
-
+MIPS32 MSB/LSB version: https://github.com/xtaci/kcptun/issues/29
 
 ### Finalspeed
 
