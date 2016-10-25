@@ -143,6 +143,8 @@ chattr -i /serverspeeder/etc/apx* && /serverspeeder/bin/serverSpeeder.sh uninsta
 https://www.91yun.org/serverspeeder91yun  
 > CentOS 7.1
 * rpm -ivh http://vault.centos.org/7.1.1503/updates/x86_64/Packages/kernel-3.10.0-229.1.2.el7.x86_64.rpm --force
+> Ubuntu 14.04
+* wget http://security.ubuntu.com/ubuntu/pool/main/l/linux-lts-utopic/linux-image-3.16.0-43-generic_3.16.0-43.58~14.04.1_amd64.deb  && dpkg -i *.deb
 
 ## Server + Client both sides
 
