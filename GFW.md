@@ -8,7 +8,7 @@
 	- [C version on CentOS](#c-version-on-centos)
 	- [Docker](#docker)
 	- [Multi Users](#multi-users)
-	- [Manager/Pnael](#managerpnael)
+	- [Manager/Panel](#managerpanel)
 - [LightSword](#lightsword)
 	- [CentOS](#centos)
 - [Other tools](#other-tools)
@@ -76,7 +76,7 @@ docker pull dockerzone/shadowsocks-server:latest
 https://github.com/mengskysama/shadowsocks/tree/manyuser  
 https://github.com/orvice/ss-panel
 
-## Manager/Pnael
+## Manager/Panel
 https://github.com/orvice/ss-panel
 https://github.com/sendya/shadowsocks-panel
 
