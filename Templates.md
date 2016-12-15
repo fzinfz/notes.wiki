@@ -32,7 +32,7 @@ echo "net.ipv4.tcp_congestion_control=bbr" >> /etc/sysctl.conf
 sysctl -p
 ```
 # Docker
-## Install
+## Install(kernel>=3.10)
 ```
 curl -fsSL https://get.docker.com/ | sh
 sudo systemctl enable docker.service
