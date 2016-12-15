@@ -32,7 +32,7 @@ echo "net.ipv4.tcp_congestion_control=bbr" >> /etc/sysctl.conf
 sysctl -p
 ```
 ## Check qdisc
-tc qdisc show
+`tc qdisc show`
 
 # Docker
 ## Install(kernel>=3.10)
