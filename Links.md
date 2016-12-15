@@ -2,7 +2,9 @@
 http://explainshell.com/
 
 # Networking
+## Subnet
 http://www.balticnetworkstraining.com/subnet-calculator/
+http://www.mikrotik.com/img/netaddresses2.pdf
 
 # Virtualization
 
