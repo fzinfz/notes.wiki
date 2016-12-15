@@ -1,6 +1,5 @@
 <!-- TOC -->
 
-- [Firewall](#firewall)
 - [Cow - Auto detect blocked sites](#cow-auto-detect-blocked-sites)
 - [GO Simple Tunnel](#go-simple-tunnel)
 - [Shadowsocks](#shadowsocks)
@@ -24,16 +23,9 @@
 		- [KCPTun](#kcptun)
 		- [Finalspeed](#finalspeed)
 - [introspectable tunnels to localhost](#introspectable-tunnels-to-localhost)
+- [Firewall](#firewall)
 
 <!-- /TOC -->
-
-# Firewall
-```
-firewall-cmd --zone=public --add-port=4433/tcp --permanent
-firewall-cmd --zone=public --add-port=4433/udp--permanent
-firewall-cmd --reload
-firewall-cmd --list-all
-```
 
 # Cow - Auto detect blocked sites
 https://github.com/cyfdecyf/cow
