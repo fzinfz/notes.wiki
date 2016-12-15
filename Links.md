@@ -3,21 +3,20 @@ http://explainshell.com/
 
 # Networking
 ## Subnet
-http://www.balticnetworkstraining.com/subnet-calculator/
+http://www.balticnetworkstraining.com/subnet-calculator/  
 http://www.mikrotik.com/img/netaddresses2.pdf
 
 ## Optimization
 http://www.thequilt.net/wp-content/uploads/BBR-TCP-Opportunities.pdf https://fasterdata.es.net/assets/Papers-and-Publications/100G-Tuning-TechEx2016.tierney.pdf
 
 ## TCP BBR: Congestion-Based Congestion Control
-http://events.linuxfoundation.org/sites/events/files/slides/Linux_traffic_control.pdf https://www.ietf.org/proceedings/97/slides/slides-97-iccrg-bbr-congestion-control-02.pdf 
+http://events.linuxfoundation.org/sites/events/files/slides/Linux_traffic_control.pdf   https://www.ietf.org/proceedings/97/slides/slides-97-iccrg-bbr-congestion-control-02.pdf   
 http://queue.acm.org/detail.cfm?id=3022184
 
 # Virtualization
 
 ## Vagrant
-https://atlas.hashicorp.com/boxes/
-
+https://atlas.hashicorp.com/boxes/  
 Get Direct link: https://github.com/everyx/vagrant-box-download-helper-everyx.user.js
 
 ## QEMU
@@ -25,7 +24,6 @@ disk convert: https://cloudbase.it/qemu-img-windows/
 [Building ARM containers on any x86 machine, even DockerHub](https://resin.io/blog/building-arm-containers-on-any-x86-machine-even-dockerhub/)
 
 # Docker
-
 ## Linux based On Windows/Mac
 https://docs.docker.com/engine/installation/windows/  
 https://docs.docker.com/machine/drivers/  
