@@ -23,7 +23,6 @@
 		- [KCPTun](#kcptun)
 		- [Finalspeed](#finalspeed)
 - [introspectable tunnels to localhost](#introspectable-tunnels-to-localhost)
-- [Firewall](#firewall)
 
 <!-- /TOC -->
 
