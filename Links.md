@@ -16,3 +16,25 @@ Get Direct link: https://github.com/everyx/vagrant-box-download-helper-everyx.us
 ## QEMU
 disk convert: https://cloudbase.it/qemu-img-windows/  
 [Building ARM containers on any x86 machine, even DockerHub](https://resin.io/blog/building-arm-containers-on-any-x86-machine-even-dockerhub/)
+
+# Docker
+
+## Linux based On Windows/Mac
+https://docs.docker.com/engine/installation/windows/  
+https://docs.docker.com/machine/drivers/  
+https://forums.docker.com/t/how-can-i-ssh-into-the-betas-mobylinuxvm/10991/
+
+## China Mirrors
+https://hpc.aliyun.com/doc/docker%E9%95%9C%E5%83%8F%E6%9C%8D%E5%8A%A1  
+https://servers.ustclug.org/2015/05/new-docker-hub-registry-mirror/ 
+```
+docker login -u anonymouse -p anonymouse docker.mirrors.ustc.edu.cn 
+```
+
+### boot2docker
+```
+echo EXTRA_ARGS="--registry-mirror=https://docker.mirrors.ustc.edu.cn"  >>  /var/lib/boot2docker/profile
+```
+
+## Deploying a registry server
+https://github.com/docker/distribution/blob/master/docs/deploying.md  
