@@ -31,10 +31,7 @@ https://servers.ustclug.org/2015/05/new-docker-hub-registry-mirror/
 docker login -u anonymouse -p anonymouse docker.mirrors.ustc.edu.cn 
 ```
 
-### boot2docker
+### [boot2docker](https://github.com/boot2docker/boot2docker)
 ```
 echo EXTRA_ARGS="--registry-mirror=https://docker.mirrors.ustc.edu.cn"  >>  /var/lib/boot2docker/profile
 ```
-
-## Deploying a registry server
-https://github.com/docker/distribution/blob/master/docs/deploying.md  
