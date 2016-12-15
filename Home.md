@@ -1,1 +1,1 @@
-Welcome to the notes wiki! v2
+Welcome to the notes wiki!
