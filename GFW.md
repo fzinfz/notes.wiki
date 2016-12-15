@@ -77,7 +77,7 @@ https://github.com/mengskysama/shadowsocks/tree/manyuser
 https://github.com/orvice/ss-panel
 
 ## Manager/Panel
-https://github.com/orvice/ss-panel
+https://github.com/orvice/ss-panel  
 https://github.com/sendya/shadowsocks-panel
 
 docker pull gyteng/ssmgr
