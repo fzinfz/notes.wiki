@@ -16,7 +16,7 @@ awk -F\' '/menuentry / {print $2}' /boot/grub/grub.cfg
 vi /etc/default/grub
 update-grub
 ```
-# Enable TCP BBR of Kernel 4.9
+# Enable TCP [BBR](./Links#bbr) of Kernel 4.9
 ## Load and check BBR module(Optional)
 ```
 modprobe tcp_bbr
@@ -33,11 +33,6 @@ sysctl -p
 ```
 ## Check qdisc
 `tc qdisc show`
-## Documents
-http://events.linuxfoundation.org/sites/events/files/slides/Linux_traffic_control.pdf
-https://www.ietf.org/proceedings/97/slides/slides-97-iccrg-bbr-congestion-control-02.pdf
-http://www.thequilt.net/wp-content/uploads/BBR-TCP-Opportunities.pdf
-https://fasterdata.es.net/assets/Papers-and-Publications/100G-Tuning-TechEx2016.tierney.pdf
 
 # Docker
 ## Install(kernel>=3.10)
