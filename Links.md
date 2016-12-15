@@ -1,8 +1,8 @@
-# Linux
+# Linux Shell
 http://explainshell.com/
 
 # Networking
-## Subnet
+## Subnetting
 http://www.balticnetworkstraining.com/subnet-calculator/  
 http://www.mikrotik.com/img/netaddresses2.pdf
 
