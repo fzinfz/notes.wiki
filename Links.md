@@ -44,3 +44,28 @@ docker login -u anonymouse -p anonymouse docker.mirrors.ustc.edu.cn
 ```
 echo EXTRA_ARGS="--registry-mirror=https://docker.mirrors.ustc.edu.cn"  >>  /var/lib/boot2docker/profile
 ```
+
+# Cloud
+# Trial
+https://tryappservice.azure.com 
+
+# Pricing
+https://aws.amazon.com/free/
+https://aws.amazon.com/ec2/pricing/
+https://calculator.s3.amazonaws.com/index.html
+
+https://azure.microsoft.com/en-us/pricing/calculator/ 
+https://azure.microsoft.com/en-us/pricing/details/app-service/ 
+
+https://cloud.google.com/pricing/
+https://cloud.google.com/compute/pricing
+https://cloud.google.com/storage/pricing
+
+https://www.vultr.com/pricing/
+https://www.linode.com/pricing
+https://www.digitalocean.com/pricing/
+
+https://www.sinacloud.com/index/price.html
+https://www.daocloud.io/pricing/public.html
+https://www.qingcloud.com/pricing/plan
+
