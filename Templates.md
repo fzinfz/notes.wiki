@@ -39,3 +39,14 @@ iptables -D INPUT 2
 ```
 ufw allow 11200:11299/tcp
 ```
+
+# Nginx
+## Display file as text
+```
+location /code/ {
+    # All files in it
+    location ~* {
+        add_header Content-Type text/plain;
+    }
+}
+```
