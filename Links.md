@@ -1,3 +1,9 @@
+# Linux
+http://explainshell.com/
+
+# Networking
+http://www.balticnetworkstraining.com/subnet-calculator/
+
 # Virtualization
 
 ## Vagrant
