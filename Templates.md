@@ -34,6 +34,8 @@ sysctl -p
 # Docker
 ## Install
 curl -fsSL https://get.docker.com/ | sh
+sudo systemctl enable docker.service
+sudo systemctl start docker
 
 # Proxy
 ```
