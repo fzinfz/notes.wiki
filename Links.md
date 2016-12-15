@@ -65,7 +65,11 @@ https://www.vultr.com/pricing/
 https://www.linode.com/pricing   
 https://www.digitalocean.com/pricing/
 
+https://www.aliyun.com/price/product?#/ecs/detail (Compute)  
+https://help.aliyun.com/document_detail/25382.html (HDD)  
+https://www.qcloud.com/document/product/213/2179  
+https://www.qingcloud.com/pricing/plan
 https://www.sinacloud.com/index/price.html   
 https://www.daocloud.io/pricing/public.html  
-https://www.qingcloud.com/pricing/plan
+
 
