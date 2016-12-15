@@ -1,15 +1,18 @@
 # Enable TCP BBR of Kernel 4.9
 ## Load and check BBR module(Optional)
+```
 modprobe tcp_bbr
 lsmod | grep bbr
 sysctl net.ipv4.tcp_available_congestion_control
+```
 ## Enable tcp_congestion_control temporarily
-sysctl -w tcp_congestion_control=bbr
+`sysctl -w tcp_congestion_control=bbr`
 ## Enable tcp_congestion_control permanently
+```
 echo "net.core.default_qdisc=fq" >> /etc/sysctl.conf
 echo "net.ipv4.tcp_congestion_control=bbr" >> /etc/sysctl.conf
 sysctl -p
-
+```
 # Proxy
 ```
 export http_proxy=http://192.168.4.10:7778/  
