@@ -1,3 +1,14 @@
+# Install Kernel 4.9
+## Ubuntu
+```
+mkdir kernel-4.9 && cd kernel-4.9
+
+wget http://kernel.ubuntu.com/~kernel-ppa/mainline/v4.9/linux-headers-4.9.0-040900_4.9.0-040900.201612111631_all.deb
+wget http://kernel.ubuntu.com/~kernel-ppa/mainline/v4.9/linux-headers-4.9.0-040900-generic_4.9.0-040900.201612111631_amd64.deb
+wget http://kernel.ubuntu.com/~kernel-ppa/mainline/v4.9/linux-image-4.9.0-040900-generic_4.9.0-040900.201612111631_amd64.deb
+
+sudo dpkg -i *.deb
+```
 # Enable TCP BBR of Kernel 4.9
 ## Load and check BBR module(Optional)
 ```
