@@ -5,6 +5,8 @@ http://explainshell.com/
 ## Subnet
 http://www.balticnetworkstraining.com/subnet-calculator/
 http://www.mikrotik.com/img/netaddresses2.pdf
+## BBR
+http://events.linuxfoundation.org/sites/events/files/slides/Linux_traffic_control.pdf https://www.ietf.org/proceedings/97/slides/slides-97-iccrg-bbr-congestion-control-02.pdf http://www.thequilt.net/wp-content/uploads/BBR-TCP-Opportunities.pdf https://fasterdata.es.net/assets/Papers-and-Publications/100G-Tuning-TechEx2016.tierney.pdf
 
 # Virtualization
 
