@@ -12,6 +12,7 @@ sudo dpkg -i *.deb
 # Grub
 ## Ubuntu
 ```
+awk -F\' '/menuentry / {print $2}' /boot/grub/grub.cfg
 vi /etc/default/grub
 update-grub
 ```
@@ -30,6 +31,10 @@ echo "net.core.default_qdisc=fq" >> /etc/sysctl.conf
 echo "net.ipv4.tcp_congestion_control=bbr" >> /etc/sysctl.conf
 sysctl -p
 ```
+# Docker
+## Install
+curl -fsSL https://get.docker.com/ | sh
+
 # Proxy
 ```
 export http_proxy=http://192.168.4.10:7778/  
