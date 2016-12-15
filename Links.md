@@ -7,10 +7,14 @@ http://www.balticnetworkstraining.com/subnet-calculator/
 http://www.mikrotik.com/img/netaddresses2.pdf
 
 ## Optimization
-http://www.thequilt.net/wp-content/uploads/BBR-TCP-Opportunities.pdf https://fasterdata.es.net/assets/Papers-and-Publications/100G-Tuning-TechEx2016.tierney.pdf
+https://fasterdata.es.net/assets/Papers-and-Publications/100G-Tuning-TechEx2016.tierney.pdf
 
-## TCP BBR: Congestion-Based Congestion Control
-http://events.linuxfoundation.org/sites/events/files/slides/Linux_traffic_control.pdf   https://www.ietf.org/proceedings/97/slides/slides-97-iccrg-bbr-congestion-control-02.pdf   
+### TC
+http://events.linuxfoundation.org/sites/events/files/slides/Linux_traffic_control.pdf   
+
+### TCP BBR: Congestion-Based Congestion Control
+https://www.ietf.org/proceedings/97/slides/slides-97-iccrg-bbr-congestion-control-02.pdf   
+http://www.thequilt.net/wp-content/uploads/BBR-TCP-Opportunities.pdf
 http://queue.acm.org/detail.cfm?id=3022184
 
 # Virtualization
