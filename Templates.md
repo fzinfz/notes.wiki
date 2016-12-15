@@ -9,6 +9,12 @@ wget http://kernel.ubuntu.com/~kernel-ppa/mainline/v4.9/linux-image-4.9.0-040900
 
 sudo dpkg -i *.deb
 ```
+# Grub
+## Ubuntu
+```
+vi /etc/default/grub
+update-grub
+```
 # Enable TCP BBR of Kernel 4.9
 ## Load and check BBR module(Optional)
 ```
