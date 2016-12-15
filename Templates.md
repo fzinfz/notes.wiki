@@ -16,7 +16,7 @@ awk -F\' '/menuentry / {print $2}' /boot/grub/grub.cfg
 vi /etc/default/grub
 update-grub
 ```
-# Enable TCP [BBR](./Links#tcp-bbr-congestion-based-congestion-control) of Kernel 4.9
+# Enable [TCP BBR](./Links#tcp-bbr-congestion-based-congestion-control) of Kernel 4.9
 ## Load and check BBR module(Optional)
 ```
 modprobe tcp_bbr
