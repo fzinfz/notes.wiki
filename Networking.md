@@ -1,4 +1,5 @@
 # Firewall Templates
+## CentOS
 ```
 firewall-cmd --permanent --zone=public \
 --add-rich-rule="rule family="ipv4" \
@@ -11,7 +12,10 @@ firewall-cmd --reload
 firewall-cmd --list-all
 
 service firewalld stop 
+```
 
+## All
+```
 iptables -I INPUT -i docker0 -j ACCEPT
 iptables -I INPUT -s  localhost -j ACCEPT
 
