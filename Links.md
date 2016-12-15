@@ -6,5 +6,5 @@ https://atlas.hashicorp.com/boxes/
 Get Direct link: https://github.com/everyx/vagrant-box-download-helper-everyx.user.js
 
 ## QEMU
-disk convert: https://cloudbase.it/qemu-img-windows/
+disk convert: https://cloudbase.it/qemu-img-windows/  
 [Building ARM containers on any x86 machine, even DockerHub](https://resin.io/blog/building-arm-containers-on-any-x86-machine-even-dockerhub/)
