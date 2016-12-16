@@ -26,14 +26,14 @@ reboot
 ```
 
 # Enable [TCP BBR](./Links#tcp-bbr-congestion-based-congestion-control) of Kernel 4.9
-## Load and check BBR module
+## Load and check BBR module(Optional)
 ```
 modprobe tcp_bbr
 lsmod | grep bbr
 sysctl net.ipv4.tcp_available_congestion_control
 ```
 ## Enable tcp_congestion_control temporarily
-`sysctl -w tcp_congestion_control=bbr`
+`sysctl -w net.ipv4.tcp_congestion_control=bbr`
 ## Enable tcp_congestion_control permanently
 ```
 echo "net.core.default_qdisc=fq" >> /etc/sysctl.conf
