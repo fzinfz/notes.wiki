@@ -44,6 +44,7 @@ sudo systemctl start docker
 ```
 
 # Ethernet
+```
 ls -l /sys/class/net/
 ip addr show dev eth1
 ifconfig ens7 10.99.0.10/16 up
@@ -51,6 +52,7 @@ ip addr flush dev eth0
 ifconfig eth0 0.0.0.0 0.0.0.0 && dhclient  
 dhclient -r eth0
 dhclient eth0
+```
 
 # Proxy
 ```
