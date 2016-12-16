@@ -9,14 +9,19 @@ wget http://kernel.ubuntu.com/~kernel-ppa/mainline/v4.9/linux-image-4.9.0-040900
 
 sudo dpkg -i *.deb
 ```
+Tested on debian 8.6 and Ubuntu 16.10.
+### Debian Official
+`echo  "deb http://ftp.de.debian.org/debian experimental main"  >>  /etc/apt/sources.list`
+
 # Grub
-## Ubuntu
+## Ubuntu / Debian
 ```
 awk -F\' '/menuentry / {print $2}' /boot/grub/grub.cfg
 vi /etc/default/grub
 update-grub
 reboot
 ```
+
 # Enable [TCP BBR](./Links#tcp-bbr-congestion-based-congestion-control) of Kernel 4.9
 ## Load and check BBR module(Optional)
 ```
