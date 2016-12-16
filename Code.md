@@ -9,9 +9,12 @@ wget http://kernel.ubuntu.com/~kernel-ppa/mainline/v4.9/linux-image-4.9.0-040900
 
 sudo dpkg -i *.deb
 ```
-Tested on debian 8.6 and Ubuntu 16.10.
+Tested on Debian 8.6 and Ubuntu 16.10.
 ### Debian Official
-`echo  "deb http://ftp.de.debian.org/debian experimental main"  >>  /etc/apt/sources.list`
+```
+echo  "deb http://ftp.de.debian.org/debian experimental main"  >>  /etc/apt/sources.list
+apt-get update && apt-cache search linux-image-4.9
+```
 
 # Grub
 ## Ubuntu / Debian
