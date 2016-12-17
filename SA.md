@@ -129,3 +129,23 @@ echo >> /etc/fstab
 echo /dev/vdb1               /mnt/blockstorage       ext4    defaults,noatime 0 0 >> /etc/fstab
 mount /mnt/blockstorage
 ```
+
+# VSphere / ESXi
+## [Raw disk mapping(RDM)](https://kb.vmware.com/selfservice/microsites/search.do?language=en_US&cmd=displayKC&externalId=1026256)
+ls -alh /vmfs/devices/disks
+vmkfstools -r /vmfs/devices/disks/<device> example.vmdk
+vmkfstools -z /vmfs/devices/disks/<device> example.vmdk
+
+## [Config](https://kb.vmware.com/selfservice/microsites/search.do?language=en_US&cmd=displayKC&externalId=2042141)
+### Backup
+`vim-cmd hostsvc/firmware/backup_config`
+### Restore
+```
+vim-cmd hostsvc/maintenance_mode_enter
+vim-cmd hostsvc/firmware/restore_config /tmp/configBundle.tgz
+```
+## vmdk
+```
+vmkfstools -i "source.vmdk" -d thin "destination.vmdk"
+```
+The tool also reverts a vmdk which was blown up, back into a thin file! ([Ref](http://www.how2blog.de/?p=98))
