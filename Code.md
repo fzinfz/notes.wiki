@@ -26,7 +26,7 @@ reboot
 ```
 
 # Enable [TCP BBR](./Links#tcp-bbr-congestion-based-congestion-control) of Kernel 4.9
-## Load and check BBR module(Optional)
+## Manually Load and check BBR module(Optional)
 ```
 modprobe tcp_bbr
 lsmod | grep bbr
