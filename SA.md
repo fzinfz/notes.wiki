@@ -1,7 +1,8 @@
 <!-- TOC -->
 
-- [Install Kernel 4.9](#install-kernel-49)
-    - [Ubuntu](#ubuntu)
+- [Check release & kernel](#check-release--kernel)
+- [Kernel 4.9](#kernel-49)
+    - [Ubuntu / Debian](#ubuntu--debian)
         - [Debian Official](#debian-official)
 - [Grub](#grub)
     - [Ubuntu / Debian](#ubuntu--debian)
@@ -12,11 +13,19 @@
     - [Check](#check)
 - [Docker](#docker)
     - [Install(kernel>=3.10)](#installkernel310)
+- [vi/wim](#viwim)
+- [System](#system)
+    - [Timezone](#timezone)
+    - [history without line numbers](#history-without-line-numbers)
+        - [systemctl](#systemctl)
+- [Files](#files)
+- [Dropbox](#dropbox)
+    - [link account](#link-account)
 - [Ethernet](#ethernet)
 - [Proxy](#proxy)
 - [Firewall](#firewall)
+    - [iptables](#iptables)
     - [CentOS](#centos)
-    - [All](#all)
     - [Ubuntu 16](#ubuntu-16)
 - [Nginx](#nginx)
     - [Display file as text](#display-file-as-text)
@@ -27,11 +36,18 @@
         - [Backup](#backup)
         - [Restore](#restore)
     - [vmdk](#vmdk)
+- [Serial Console](#serial-console)
 
 <!-- /TOC -->
 
-# Install Kernel 4.9
-## Ubuntu
+# Check release & kernel
+```
+lsb_release -a
+uname -a
+cat /etc/*-release
+```
+# Kernel 4.9
+## Ubuntu / Debian
 ```
 mkdir kernel-4.9 && cd kernel-4.9
 
@@ -87,6 +103,51 @@ sudo systemctl enable docker.service
 sudo systemctl start docker
 ```
 
+# vi/wim
+```
+cw: change word
+ciw: change word from cursor
+```
+
+# System
+## Timezone  
+`TZ='Asia/Shanghai'; export TZ`
+
+## history without line numbers  
+`history | cut -c 8-`
+
+### systemctl
+https://wiki.archlinux.org/index.php/systemd
+
+```
+systemctl status    
+
+systemctl
+systemctl --failed
+
+systemctl list-unit-files
+systemctl enable xxx
+```
+
+# Files
+```
+sudo ncdu
+sudo du -hcd 2  / | more
+sudo  du -a / | sort -n -r | head -n 20
+sudo apt-get autoclean
+
+dd if=/dev/zero of=/root/testfile bs=1G count=1 oflag=direct    
+dd if=/dev/zero of=/root/testfile bs=512 count=1000 oflag=direct
+```
+- The ~/.bash_profile would be used once, at login.
+- The ~/.bashrc script is read every time a shell is started.
+
+# Dropbox
+## link account
+`~/.dropbox-dist/dropboxd`  
+dropboxd will create a ~/Dropbox folder and start synchronizing it after this step!  
+unlink: https://www.dropbox.com/account#security  
+
 # Ethernet
 ```
 ls -l /sys/class/net/
@@ -108,6 +169,18 @@ export rsync_proxy=$http_proxy
 ```
 
 # Firewall
+## iptables
+```
+iptables -I INPUT -i docker0 -j ACCEPT
+iptables -I INPUT -s  localhost -j ACCEPT
+
+iptables -A INPUT --dport 5355 -j DROP
+iptables -A INPUT -p tcp -m multiport  --dport 3306,6379 -j DROP
+iptables -A INPUT -p udp --dport 161 -j ACCEPT
+iptables-save
+iptables -L --line-numbers
+iptables -D INPUT 2
+```
 ## CentOS
 ```
 firewall-cmd --permanent --zone=public \
@@ -121,19 +194,6 @@ firewall-cmd --reload
 firewall-cmd --list-all
 
 service firewalld stop 
-```
-
-## All
-```
-iptables -I INPUT -i docker0 -j ACCEPT
-iptables -I INPUT -s  localhost -j ACCEPT
-
-iptables -A INPUT --dport 5355 -j DROP
-iptables -A INPUT -p tcp -m multiport  --dport 3306,6379 -j DROP
-iptables -A INPUT -p udp --dport 161 -j ACCEPT
-iptables-save
-iptables -L --line-numbers
-iptables -D INPUT 2
 ```
 ## Ubuntu 16
 ```
@@ -186,3 +246,11 @@ vim-cmd hostsvc/firmware/restore_config /tmp/configBundle.tgz
 vmkfstools -i "source.vmdk" -d thin "destination.vmdk"
 ```
 The tool also reverts a vmdk which was blown up, back into a thin file! ([Ref](http://www.how2blog.de/?p=98))
+
+# Serial Console
+https://wiki.openwrt.org/doc/hardware/port.serial
+```
+cat openwrt-lantiq-ram-u-boot.asc > /dev/ttyUSB0
+screen /dev/ttyUSB0 115200
+picocom -b 115200 /dev/ttyUSB0
+```
