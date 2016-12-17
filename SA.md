@@ -5,7 +5,7 @@
         - [Debian Official](#debian-official)
 - [Grub](#grub)
     - [Ubuntu / Debian](#ubuntu--debian)
-- [Enable [TCP BBR](./Links#tcp-bbr-congestion-based-congestion-control) of Kernel 4.9](#enable-tcp-bbrlinkstcp-bbr-congestion-based-congestion-control-of-kernel-49)
+- [Enable TCP BBR of Kernel 4.9](#enable-tcp-bbr-of-kernel-49)
     - [Manually Load and check BBR module(Optional)](#manually-load-and-check-bbr-moduleoptional)
     - [Enable tcp_congestion_control temporarily](#enable-tcp_congestion_control-temporarily)
     - [Enable tcp_congestion_control permanently](#enable-tcp_congestion_control-permanently)
@@ -22,14 +22,13 @@
     - [Display file as text](#display-file-as-text)
 - [Storage](#storage)
 - [VSphere / ESXi](#vsphere--esxi)
-    - [[Raw disk mapping (RDM)](https://kb.vmware.com/selfservice/microsites/search.do?language=en_US&cmd=displayKC&externalId=1026256)](#raw-disk-mapping-rdmhttpskbvmwarecomselfservicemicrositessearchdolanguageen_uscmddisplaykcexternalid1026256)
-    - [[Config](https://kb.vmware.com/selfservice/microsites/search.do?language=en_US&cmd=displayKC&externalId=2042141)](#confighttpskbvmwarecomselfservicemicrositessearchdolanguageen_uscmddisplaykcexternalid2042141)
+    - [Raw disk mapping (RDM)](#raw-disk-mapping-rdm)
+    - [Config](#config)
         - [Backup](#backup)
         - [Restore](#restore)
     - [vmdk](#vmdk)
 
 <!-- /TOC -->
-
 
 # Install Kernel 4.9
 ## Ubuntu
@@ -58,7 +57,8 @@ update-grub
 reboot
 ```
 
-# Enable [TCP BBR](./Links#tcp-bbr-congestion-based-congestion-control) of Kernel 4.9
+# Enable TCP BBR of Kernel 4.9
+[docs](./Links#tcp-bbr-congestion-based-congestion-control)
 ## Manually Load and check BBR module(Optional)
 ```
 modprobe tcp_bbr
@@ -164,14 +164,16 @@ mount /mnt/blockstorage
 ```
 
 # VSphere / ESXi
-## [Raw disk mapping (RDM)](https://kb.vmware.com/selfservice/microsites/search.do?language=en_US&cmd=displayKC&externalId=1026256)
+## Raw disk mapping (RDM)
 ```
 ls -alh /vmfs/devices/disks
 vmkfstools -r /vmfs/devices/disks/<device> example.vmdk
 vmkfstools -z /vmfs/devices/disks/<device> example.vmdk
 ```
+[Ref](https://kb.vmware.com/selfservice/microsites/search.do?language=en_US&cmd=displayKC&externalId=1026256)
 
-## [Config](https://kb.vmware.com/selfservice/microsites/search.do?language=en_US&cmd=displayKC&externalId=2042141)
+## Config
+[Ref](https://kb.vmware.com/selfservice/microsites/search.do?language=en_US&cmd=displayKC&externalId=2042141)
 ### Backup
 `vim-cmd hostsvc/firmware/backup_config`
 ### Restore
