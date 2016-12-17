@@ -131,7 +131,7 @@ mount /mnt/blockstorage
 ```
 
 # VSphere / ESXi
-## [Raw disk mapping(RDM)](https://kb.vmware.com/selfservice/microsites/search.do?language=en_US&cmd=displayKC&externalId=1026256)
+## [Raw disk mapping (RDM)](https://kb.vmware.com/selfservice/microsites/search.do?language=en_US&cmd=displayKC&externalId=1026256)
 ls -alh /vmfs/devices/disks
 vmkfstools -r /vmfs/devices/disks/<device> example.vmdk
 vmkfstools -z /vmfs/devices/disks/<device> example.vmdk
